@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heart Landing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="terminal-container">
+        <div class="terminal-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="title">Heart Landing - Terminal</span>
+        </div>
+        
+        <div class="terminal-body">
+            <div class="line green">[system] Initializing heart.PROTOCOL_v2.0...</div>
+            <div class="line pink">[status] Ready.</div>
+            <div class="line grey">> One encrypted package found for you.</div>
+            
+            <div class="btn-wrapper">
+                <button id="decrypt-btn">🔓 DECRYPT MESSAGE</button>
+            </div>
+            
+            <div class="line mini-text">(or just click anywhere)</div>
+        </div>
+    </div>
+
+    <canvas id="heartCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
+                
